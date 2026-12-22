@@ -39,7 +39,7 @@ document.getElementById('pd').innerHTML=`
 <p>${p.desc}</p>
 ${variantsHTML}
 <div class="btn-row"><a class="btn btn-primary" href="contact.html?enquire=${p.id}">Enquire About This Piece</a><a class="btn btn-secondary" href="shop.html">Continue Browsing</a></div>
-<table class="spec-table"><tr><td>Fabric</td><td>${p.fabric}</td></tr><tr><td>Color</td><td>${p.color}</td></tr><tr><td>Available Sizes</td><td>42 (M), 44 (L), 46 (XL)</td></tr><tr><td>Care</td><td>Dry clean recommended for hand embroidery</td></tr></table>
+<table class="spec-table"><tr><td>Fabric</td><td>${p.fabric}</td></tr><tr><td>Color</td><td>${p.color}</td></tr><tr><td>Available Sizes</td><td>${p.sizeNote || "42 (M), 44 (L), 46 (XL)"}</td></tr><tr><td>Care</td><td>Dry clean recommended for hand embroidery</td></tr></table>
 </div>`;
 document.querySelectorAll('.variant').forEach(v=>v.onclick=()=>{document.querySelectorAll('.variant').forEach(x=>x.classList.remove('selected'));v.classList.add('selected');const img=document.getElementById('pd-img'); if(img) img.src=v.dataset.img;});
 document.getElementById('rel').innerHTML=PRODUCTS.filter(x=>x.id!==p.id).slice(0,4).map(cardHTML).join('');

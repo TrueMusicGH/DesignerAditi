@@ -247,5 +247,44 @@ const PRODUCTS = [
     tag: "New",
     desc: "Golden brown kurti with an intricately embroidered neckline and cuffs, paired with matching straight-fit palazzo trousers.",
     image: "assets/products/gold-embroidered-kurti-palazzo-1.jpg"
+  },
+  {
+    id: "green-brocade-coord-set-01",
+    name: "Green Brocade Co-ord Set",
+    category: "Co-ords",
+    price: 4500,
+    originalPrice: 5500,
+    sizes: ["S","M","L","XL"],
+    fabric: "Brocade",
+    color: "Green",
+    tag: "Sale",
+    desc: "Emerald green brocade co-ord set with a subtle woven motif, featuring a straight kurti and matching trousers. Originally ₹5,500, now available at ₹4,500.",
+    image: "assets/products/green-brocade-coord-set-1.jpg"
+  },
+  {
+    id: "cream-silk-saree-01",
+    name: "Cream Silk Saree",
+    category: "Ethnic",
+    price: 6200,
+    sizes: ["Free Size"],
+    sizeNote: "Free Size",
+    fabric: "Silk",
+    color: "Cream with Red Blouse",
+    tag: "New",
+    desc: "Soft cream silk saree with a subtle sheen and delicate detailing, styled with a contrasting red blouse.",
+    image: "assets/products/cream-silk-saree-1.jpg"
+  },
+  {
+    id: "kotki-dress-01",
+    name: "Kotki Dress",
+    category: "Dresses",
+    price: 2600,
+    originalPrice: 3500,
+    sizes: ["S","M","L","XL"],
+    fabric: "As pictured",
+    color: "Maroon, Red & Black",
+    tag: "Sale",
+    desc: "Collared Kotki dress in maroon with contrasting zigzag panels and matching trousers. Originally ₹3,500, now available at ₹2,600.",
+    image: "assets/products/kotki-dress-1.jpg"
   }
 ];

@@ -161,5 +161,79 @@ const PRODUCTS = [
     tag: "Sale",
     desc: "Elegant silk dress with a relaxed, contemporary silhouette. Originally ₹3,800, now available at ₹2,800.",
     image: "assets/products/silk-dress-1.png"
+  },
+  {
+    id: "long-maxi-dress-mudal-silk-01",
+    name: "Long Maxi Dress Pure Mudal Silk",
+    category: "Dresses",
+    price: 3800,
+    originalPrice: 4200,
+    sizes: ["S","M","L","XL"],
+    fabric: "Pure Mudal Silk",
+    color: "As pictured",
+    tag: "Sale",
+    desc: "Long maxi dress crafted in pure Mudal silk with a flowing, colourful silhouette. Originally ₹4,200, now available at ₹3,800.",
+    image: "assets/products/long-maxi-dress-mudal-silk-1.jpg"
+  },
+  {
+    id: "south-cotton-dress-kantha-01",
+    name: "South Cotton Dress with Kantha Embroidery",
+    category: "Dresses",
+    price: 2200,
+    originalPrice: 2800,
+    sizes: ["S","M","L","XL"],
+    fabric: "South Cotton with Kantha Embroidery",
+    color: "As pictured",
+    tag: "Sale",
+    desc: "South cotton dress featuring traditional Kantha embroidery in rich green and red tones. Originally ₹2,800, now available at ₹2,200.",
+    image: "assets/products/south-cotton-dress-kantha-1.jpg"
+  },
+  {
+    id: "striped-coord-set-01",
+    name: "Striped Co-ord Set",
+    category: "Co-ords",
+    price: 3200,
+    sizes: ["S","M","L","XL"],
+    fabric: "As pictured",
+    color: "As pictured",
+    tag: "New",
+    desc: "Relaxed striped co-ord set with a round neck, three-quarter sleeves and wide-leg trousers. Finished with a colourful embroidered yoke.",
+    image: "assets/products/striped-coord-set-1.jpg"
+  },
+  {
+    id: "red-embroidered-kurti-palazzo-01",
+    name: "Red Embroidered Kurti & Palazzo Set",
+    category: "Co-ords",
+    price: 3200,
+    sizes: ["S","M","L","XL"],
+    fabric: "As pictured",
+    color: "Maroon & Black",
+    tag: "New",
+    desc: "Deep red embroidered kurti with contrast black sleeves, paired with a black printed palazzo.",
+    image: "assets/products/red-embroidered-kurti-palazzo-1.jpg"
+  },
+  {
+    id: "pink-embroidered-kurti-palazzo-01",
+    name: "Pink Embroidered Kurti & Palazzo Set",
+    category: "Co-ords",
+    price: 4200,
+    sizes: ["S","M","L","XL"],
+    fabric: "As pictured",
+    color: "Pink & Mint",
+    tag: "New",
+    desc: "Soft pink embroidered kurti with delicate detailing, paired with mint green palazzo trousers.",
+    image: "assets/products/pink-embroidered-kurti-palazzo-1.jpg"
+  },
+  {
+    id: "bronze-silk-maxi-dress-01",
+    name: "Bronze Silk Maxi Dress",
+    category: "Dresses",
+    price: 7500,
+    sizes: ["S","M","L","XL"],
+    fabric: "Silk",
+    color: "Bronze",
+    tag: "New",
+    desc: "Floor-length bronze silk maxi dress with an intricately embroidered yoke, shown with a potli bag.",
+    image: "assets/products/bronze-silk-maxi-dress-1.jpg"
   }
 ];

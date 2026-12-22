@@ -16,3 +16,10 @@ function cardHTML(p){
   </a>`;
 }
 function getParam(n){ return new URLSearchParams(location.search).get(n); }
+
+// Premium = anything whose price (sale or original) is above ₹4,000
+const PREMIUM_THRESHOLD = 4000;
+function isPremium(p){
+  const topPrice = Math.max(p.price || 0, p.originalPrice || 0);
+  return topPrice > PREMIUM_THRESHOLD;
+}

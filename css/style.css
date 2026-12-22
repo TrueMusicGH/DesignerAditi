@@ -132,6 +132,27 @@ a{color:inherit;text-decoration:none}
 .discount-badge{font-size:12px;font-weight:600;background:#C21F64;color:#fff;padding:3px 10px;border-radius:999px}
 .tag{font-size:12px;background:linear-gradient(90deg,#fff0f7,#ffe3ef);border:1px solid #f0c9d9;padding:3px 10px;border-radius:999px;box-shadow:0 0 10px rgba(194,31,100,.12)}
 
+/* Premium showcase - dark charcoal panel, magenta glow, cards stay white */
+.premium-section{
+  position:relative;overflow:hidden;padding:72px 0;margin-top:8px;
+  background:
+    radial-gradient(720px 340px at 8% 0%, rgba(194,31,100,.38), transparent 62%),
+    radial-gradient(620px 320px at 94% 100%, rgba(255,105,180,.20), transparent 60%),
+    linear-gradient(160deg,#2f2f2f 0%, #1d1d1d 55%, #2a2a2a 100%);
+}
+.premium-section[hidden]{display:none}
+.premium-section .section-head{margin-bottom:32px;align-items:flex-end}
+.premium-section h2{color:#fff;font-size:36px}
+.premium-eyebrow{
+  color:#fff;background:rgba(194,31,100,.28);border-color:rgba(255,255,255,.28);
+  box-shadow:0 6px 18px rgba(0,0,0,.28);
+}
+.premium-sub{color:rgba(255,255,255,.82);font-size:15px;margin-top:10px;max-width:560px}
+.premium-link{color:#fff;border-color:#ff6aa8;white-space:nowrap}
+.premium-section .card{color:var(--charcoal);border-color:rgba(255,255,255,.18);box-shadow:0 10px 30px rgba(0,0,0,.28)}
+.premium-section .card:hover{box-shadow:0 18px 44px rgba(0,0,0,.4), 0 0 0 3px rgba(255,105,180,.35)}
+.premium-grid{max-width:860px}
+
 /* Filters */
 .filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:24px}
 .filter-btn{border:1.5px solid var(--border);background:#fff;padding:8px 18px;border-radius:999px;font-family:inherit;font-weight:600;font-size:14px;cursor:pointer}
@@ -175,6 +196,9 @@ footer li{margin:8px 0}
   .hero-grid,.pd-grid,.contact-grid{grid-template-columns:1fr}
   .grid,.home-grid{grid-template-columns:repeat(2,1fr);max-width:none}
   .hero h1{font-size:38px}
+  .premium-section{padding:52px 0}
+  .premium-section .section-head{flex-direction:column;align-items:flex-start}
+  .premium-section h2{font-size:28px}
   .main-nav{display:none}
   .header-actions{gap:8px}
   .footer-inner{grid-template-columns:1fr}

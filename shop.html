@@ -25,12 +25,13 @@
 <footer><div class="footer-inner"><div><span class="footer-logo"><img src="assets/logo-full-white.svg" width="160" alt="Aditi"></span><p>Full logo in footer with adequate padding per guidelines.</p></div><div><h4 style="color:#fff">Shop</h4><ul><li><a href="shop.html">All</a></li></ul></div><div><h4 style="color:#fff">Help</h4><ul><li><a href="contact.html">Contact</a></li><li><a href="tel:+919830177739">+91 98301 77739</a></li><li><a href="https://www.facebook.com/share/1QKoLhdjHr/?mibextid=wwXIfr" target="_blank" rel="noopener">Facebook</a></li><li><a href="https://www.instagram.com/sfs_kolkata" target="_blank" rel="noopener">Instagram</a></li></ul></div></div><div class="footer-bottom">© 2026 Aditi</div></footer>
 <script src="js/products.js"></script><script src="js/main.js"></script>
 <script>
-const cats=["All",...new Set(PRODUCTS.map(p=>p.category))];
-let active="All";
+const cats=["All","Premium",...new Set(PRODUCTS.map(p=>p.category))];
+const wantedFilter=getParam('filter');
+let active=(wantedFilter && cats.includes(wantedFilter))?wantedFilter:"All";
 const fEl=document.getElementById('filters'), gEl=document.getElementById('shop-grid');
 function render(){
-  fEl.innerHTML=cats.map(c=>`<button class="filter-btn ${c===active?'active':''}" data-c="${c}">${c}</button>`).join('');
-  const list=active==="All"?PRODUCTS:PRODUCTS.filter(p=>p.category===active);
+  fEl.innerHTML=cats.map(c=>`<button class="filter-btn ${c===active?'active':''}" data-c="${c}">${c==="Premium"?"Premium (₹4,000+)":c}</button>`).join('');
+  const list=active==="All"?PRODUCTS:active==="Premium"?PRODUCTS.filter(isPremium):PRODUCTS.filter(p=>p.category===active);
   gEl.innerHTML=list.map(cardHTML).join('');
   fEl.querySelectorAll('button').forEach(b=>b.onclick=()=>{active=b.dataset.c;render();});
 }

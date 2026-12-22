@@ -42,6 +42,18 @@
 <div class="wave-wrap" aria-hidden="true"><svg viewBox="0 0 1440 110" preserveAspectRatio="none"><path d="M0,40 C240,90 480,0 720,35 C960,70 1200,10 1440,45 L1440,110 L0,110 Z" fill="#C21F64" fill-opacity="0.22"/><path d="M0,60 C260,100 520,20 760,50 C1000,80 1240,30 1440,60 L1440,110 L0,110 Z" fill="#FF69B4" fill-opacity="0.20"/><path d="M0,78 C280,105 560,45 820,70 C1080,95 1260,55 1440,78 L1440,110 L0,110 Z" fill="#C21F64" fill-opacity="0.18"/></svg></div>
 </section>
 
+<section class="premium-section" id="premium-section" hidden><div class="container">
+<div class="section-head">
+<div>
+<span class="eyebrow premium-eyebrow">Premium</span>
+<h2 class="pink-glow">The Premium Edit</h2>
+<p class="premium-sub">Signature pieces priced above ₹4,000 — crafted to stand apart.</p>
+</div>
+<a class="link-more premium-link" href="shop.html?filter=Premium">View all premium</a>
+</div>
+<div class="grid home-grid premium-grid" id="premium-grid"></div>
+</div></section>
+
 <section class="section"><div class="container">
 <div class="section-head"><h2 class="pink-glow">Our Collection</h2></div>
 <div class="grid home-grid" id="home-grid"></div>
@@ -53,5 +65,11 @@
 <div><h4 style="color:#fff;margin-bottom:8px">Company</h4><ul><li><a href="contact.html">Contact</a></li><li><a href="tel:+919830177739">+91 98301 77739</a></li><li><a href="https://www.facebook.com/share/1QKoLhdjHr/?mibextid=wwXIfr" target="_blank" rel="noopener">Facebook</a></li><li><a href="https://www.instagram.com/sfs_kolkata" target="_blank" rel="noopener">Instagram</a></li><li><a href="shop.html">Catalog</a></li></ul></div>
 </div><div class="footer-bottom">© 2026 Aditi Clothing • Catalog only • Logo to be replaced with official files</div></footer>
 <script src="js/products.js"></script><script src="js/main.js"></script>
-<script>document.getElementById('home-grid').innerHTML = PRODUCTS.map(cardHTML).join('');</script>
+<script>document.getElementById('home-grid').innerHTML = PRODUCTS.map(cardHTML).join('');
+const premiumProducts = PRODUCTS.filter(isPremium);
+const premiumGrid = document.getElementById('premium-grid');
+if (premiumProducts.length) {
+  premiumGrid.innerHTML = premiumProducts.map(cardHTML).join('');
+  document.getElementById('premium-section').hidden = false;
+}</script>
 </body></html>

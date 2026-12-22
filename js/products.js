@@ -235,5 +235,17 @@ const PRODUCTS = [
     tag: "New",
     desc: "Floor-length bronze silk maxi dress with an intricately embroidered yoke, shown with a potli bag.",
     image: "assets/products/bronze-silk-maxi-dress-1.jpg"
+  },
+  {
+    id: "gold-embroidered-kurti-palazzo-01",
+    name: "Golden Embroidered Kurti & Palazzo Set",
+    category: "Co-ords",
+    price: 5500,
+    sizes: ["S","M","L","XL"],
+    fabric: "As pictured",
+    color: "Golden Brown",
+    tag: "New",
+    desc: "Golden brown kurti with an intricately embroidered neckline and cuffs, paired with matching straight-fit palazzo trousers.",
+    image: "assets/products/gold-embroidered-kurti-palazzo-1.jpg"
   }
 ];

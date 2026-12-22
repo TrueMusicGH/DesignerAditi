@@ -31,10 +31,11 @@ const gallery = mainImg
   ? `<img id="pd-img" src="${mainImg}" alt="${p.name}">`
   : `${p.name}<br><span style="font-weight:400;font-size:14px">Image placeholder — replace with product photography</span>`;
 const variantsHTML = p.variants ? `<label>Select Color</label><div class="variant-row">${p.variants.map((v,i)=>`<div class="variant ${i===0?'selected':''}" data-img="${v.image}">${v.name}</div>`).join('')}</div>` : '';
+const oldPriceHTML = p.originalPrice ? `<span class="price-old">₹${p.originalPrice.toLocaleString('en-IN')}</span><span class="discount-badge">Save ₹${(p.originalPrice - p.price).toLocaleString('en-IN')}</span>` : '';
 document.getElementById('pd').innerHTML=`
 <div class="pd-gallery">${gallery}</div>
 <div class="pd-info"><div class="card-cat">${p.category} • ${p.tag}</div><h1>${p.name}</h1>
-<div class="pd-price">₹${p.price.toLocaleString('en-IN')}</div>
+<div class="pd-price">₹${p.price.toLocaleString('en-IN')}${oldPriceHTML}</div>
 <p>${p.desc}</p>
 ${variantsHTML}
 <div class="btn-row"><a class="btn btn-primary" href="contact.html?enquire=${p.id}">Enquire About This Piece</a><a class="btn btn-secondary" href="shop.html">Continue Browsing</a></div>

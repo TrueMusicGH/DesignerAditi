@@ -3,12 +3,15 @@ function cardHTML(p){
   const media = p.image
     ? `<img src="${p.image}" alt="${p.name}" loading="lazy">`
     : `<div class="swatch">${p.name}</div>`;
+  const oldPrice = p.originalPrice
+    ? `<span class="price-old">₹${p.originalPrice.toLocaleString('en-IN')}</span>`
+    : '';
   return `<a class="card" href="product.html?id=${p.id}">
     <div class="card-media">${media}</div>
     <div class="card-body">
       <div class="card-cat">${p.category}</div>
       <div class="card-name">${p.name}</div>
-      <div class="card-meta"><span class="price">₹${p.price.toLocaleString('en-IN')}</span><span class="tag">${p.tag}</span></div>
+      <div class="card-meta"><span class="card-price"><span class="price">₹${p.price.toLocaleString('en-IN')}</span>${oldPrice}</span><span class="tag">${p.tag}</span></div>
     </div>
   </a>`;
 }

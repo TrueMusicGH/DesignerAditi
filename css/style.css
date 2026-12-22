@@ -127,6 +127,9 @@ a{color:inherit;text-decoration:none}
 .card-name{font-weight:600;color:var(--black);margin:4px 0;font-size:16px}
 .card-meta{display:flex;justify-content:space-between;align-items:center;margin-top:8px}
 .price{font-weight:700;color:#C21F64;font-size:18px;letter-spacing:.2px}
+.card-price{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.price-old{font-weight:600;color:#8a8a8a;text-decoration:line-through;font-size:14px}
+.discount-badge{font-size:12px;font-weight:600;background:#C21F64;color:#fff;padding:3px 10px;border-radius:999px}
 .tag{font-size:12px;background:linear-gradient(90deg,#fff0f7,#ffe3ef);border:1px solid #f0c9d9;padding:3px 10px;border-radius:999px;box-shadow:0 0 10px rgba(194,31,100,.12)}
 
 /* Filters */
@@ -142,7 +145,7 @@ a{color:inherit;text-decoration:none}
 .variant{padding:8px 14px;border:1.5px solid var(--border);border-radius:999px;font-weight:600;font-size:14px;cursor:pointer;background:#fff}
 .variant.selected{border-color:var(--magenta);background:#fdf0f5}
 .pd-info h1{font-size:40px;margin-bottom:8px}
-.pd-price{font-size:24px;font-weight:700;margin:12px 0}
+.pd-price{font-size:24px;font-weight:700;margin:12px 0;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
 .size-row{display:flex;gap:10px;margin:16px 0}
 .size{width:48px;height:48px;border:1.5px solid var(--border);border-radius:12px;display:flex;align-items:center;justify-content:center;font-weight:600;cursor:pointer}
 .size.selected{border-color:var(--magenta);background:#fdf0f5}

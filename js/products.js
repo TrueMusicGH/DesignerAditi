@@ -135,5 +135,18 @@ const PRODUCTS = [
     tag: "New",
     desc: "Comfortable long dress in breathable linen cotton.",
     image: "assets/products/linen-cotton-long-dress-1.png"
+  },
+  {
+    id: "tasar-silk-set-01",
+    name: "Tasar Silk Set",
+    category: "Co-ords",
+    price: 4500,
+    originalPrice: 5800,
+    sizes: ["S","M","L","XL"],
+    fabric: "Tasar Silk",
+    color: "As pictured",
+    tag: "Sale",
+    desc: "Tasar silk set with a graceful drape and rich natural texture. Originally ₹5,800, now available at ₹4,500.",
+    image: "assets/products/tasar-silk-set-1.png"
   }
 ];

@@ -148,5 +148,18 @@ const PRODUCTS = [
     tag: "Sale",
     desc: "Tasar silk set with a graceful drape and rich natural texture. Originally ₹5,800, now available at ₹4,500.",
     image: "assets/products/tasar-silk-set-1.png"
+  },
+  {
+    id: "silk-dress-01",
+    name: "Silk Dress",
+    category: "Dresses",
+    price: 2800,
+    originalPrice: 3800,
+    sizes: ["S","M","L","XL"],
+    fabric: "Silk",
+    color: "As pictured",
+    tag: "Sale",
+    desc: "Elegant silk dress with a relaxed, contemporary silhouette. Originally ₹3,800, now available at ₹2,800.",
+    image: "assets/products/silk-dress-1.png"
   }
 ];

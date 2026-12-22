@@ -113,18 +113,6 @@ const PRODUCTS = [
     image: "assets/products/maxi-dress-brocade-jacket-1.png"
   },
   {
-    id: "lehenga-01",
-    name: "Lehenga",
-    category: "Ethnic",
-    price: 5800,
-    sizes: ["S","M","L","XL"],
-    fabric: "As pictured",
-    color: "As pictured",
-    tag: "New",
-    desc: "Elegant lehenga with intricate detailing.",
-    image: "assets/products/lehenga-1.png"
-  },
-  {
     id: "linen-cotton-long-dress-01",
     name: "Linen Cotton Long Dress",
     category: "Dresses",
